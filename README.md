@@ -39,7 +39,6 @@ DREAM BIG AND DARE TO FAIL.
 ---
 ```
 
----
 
 ## 💻 Startup Automation
 
